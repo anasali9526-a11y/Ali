@@ -1,0 +1,346 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		50D27F5F91244496A4F6B419 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6448E6F9D65F4F33843A991E /* AppDelegate.swift */; };
+		FA3E60D4BAE243EC8C46CE8E /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6359F15DB9EB404785D7F676 /* AppModel.swift */; };
+		279F106D98F74ABD8C096C8F /* CarPlayBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6AD0C149F2F4C2AAF411762 /* CarPlayBridge.swift */; };
+		B3AE9FE988FA42A784FA2175 /* DriveBrowserApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B82905DA99E140F2817909A9 /* DriveBrowserApp.swift */; };
+		9A0EA28C67754640AC1E45A7 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 032ED8DCE59D4862B096FF00 /* SceneDelegate.swift */; };
+		7DEB836DF9DC41D9A6CD9E7A /* CarPlaySceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 071AB2875F24485BB77D964D /* CarPlaySceneDelegate.swift */; };
+		CB9123A6C9504E71B9DA53D2 /* BrowserModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3AC162F7BDC474DBABC6060 /* BrowserModels.swift */; };
+		B9C9C115A16545A6BD467654 /* DefaultShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FFC8942016E4E699B655658 /* DefaultShortcuts.swift */; };
+		BC57EAC4543C4B9494647F87 /* BrowserController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1039A3A27EED4D97ABC5126A /* BrowserController.swift */; };
+		A7210698A5504441961369EE /* DRMCapability.swift in Sources */ = {isa = PBXBuildFile; fileRef = F35761EDA01343808099E469 /* DRMCapability.swift */; };
+		8267FAD5E16C4026A6FD7BA6 /* FeatureGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E402E4DC3C95450885EE4416 /* FeatureGate.swift */; };
+		ADFFC44F13E74EC28D068E6F /* MediaPlayerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44D6762203E94E9FBA02B40A /* MediaPlayerService.swift */; };
+		FD720F8928354468AF7B8006 /* PurchaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D3EFCD916B64E59BE3EDE2D /* PurchaseManager.swift */; };
+		2423D46C47AF4513B29194B2 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01FEB1E119A445D2864FE786 /* SessionStore.swift */; };
+		1E0AB32E402F42CCA5A1EF4F /* URLRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54063CA836FD4ADDAC04E016 /* URLRouter.swift */; };
+		A5BE9258F672416097E78AC1 /* AutomotiveTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E8E808AB66E4E649FE73EAB /* AutomotiveTheme.swift */; };
+		37FF1B2C212C4D1EB01386C5 /* BrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC6F3A1A3E5A461BBD573E96 /* BrowserView.swift */; };
+		7A3606A7F38547BEA7358A18 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DD26FC4EF0947C1949456B1 /* HomeView.swift */; };
+		DFBA1D8B80674C7581BB5142 /* LegalViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2F8847B63834E5F9996F63B /* LegalViews.swift */; };
+		64F2CFA528324605B2ACBE1C /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35E42FCA41A34E31A993E525 /* OnboardingView.swift */; };
+		9D22D2179D564F779C9AF180 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D991F0AACB2E4D87BE48466C /* PaywallView.swift */; };
+		A6DBF3BFF22F4CCE9F3E95D8 /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 469CBAFFD057451DBECA376E /* PlayerView.swift */; };
+		292E6DA1610247E8A8F68BA2 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97F17BC010854E4CB67116B4 /* RootView.swift */; };
+		EC0AA86223C74C93AA7CB0EC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3685B48BEF64998BFAE2F03 /* SettingsView.swift */; };
+		C9206B668AD645E59CF6C595 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 4D6AF735B9594F70A44C3FA9 /* Localizable.strings */; };
+		9502A48322654934AD309D66 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 12D7D741B94349C0861E137F /* Localizable.strings */; };
+		063960E6AAFC46FE9B75ECBC /* Products.storekit in Resources */ = {isa = PBXBuildFile; fileRef = A7CB8B551CB048FEBC2E4F47 /* Products.storekit */; };
+		F1683BFEB2F1459ABB16FCC8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 02283F61367B48F3959E1FC6 /* Assets.xcassets */; };
+		C5AB90795AD44AC3A7709D48 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4A625EAED83C4139A515C697 /* WebKit.framework */; };
+		28E432916F764E8BA59D4110 /* AVKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8E2090D317664FB893C0B605 /* AVKit.framework */; };
+		13645090339842958086AC09 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E2C15804C9414C6DB80AE04C /* AVFoundation.framework */; };
+		A2FE6E592440480D95C2CC79 /* CarPlay.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4FDA84B35B58465D832BA8D3 /* CarPlay.framework */; };
+		3802AB7E5BDC4D6E9B8BE019 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0BB227F932C04B04B8E44EB1 /* StoreKit.framework */; };
+		62BCFB0D38D54F71A68A3CD7 /* MediaPlayer.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 41F2F9EC2E5E4671A477840F /* MediaPlayer.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6448E6F9D65F4F33843A991E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/App/AppDelegate.swift"; sourceTree = "<group>"; };
+		6359F15DB9EB404785D7F676 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/App/AppModel.swift"; sourceTree = "<group>"; };
+		C6AD0C149F2F4C2AAF411762 /* CarPlayBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/App/CarPlayBridge.swift"; sourceTree = "<group>"; };
+		B82905DA99E140F2817909A9 /* DriveBrowserApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/App/DriveBrowserApp.swift"; sourceTree = "<group>"; };
+		032ED8DCE59D4862B096FF00 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/App/SceneDelegate.swift"; sourceTree = "<group>"; };
+		071AB2875F24485BB77D964D /* CarPlaySceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/CarPlay/CarPlaySceneDelegate.swift"; sourceTree = "<group>"; };
+		D3AC162F7BDC474DBABC6060 /* BrowserModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Models/BrowserModels.swift"; sourceTree = "<group>"; };
+		1FFC8942016E4E699B655658 /* DefaultShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Models/DefaultShortcuts.swift"; sourceTree = "<group>"; };
+		1039A3A27EED4D97ABC5126A /* BrowserController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Services/BrowserController.swift"; sourceTree = "<group>"; };
+		F35761EDA01343808099E469 /* DRMCapability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Services/DRMCapability.swift"; sourceTree = "<group>"; };
+		E402E4DC3C95450885EE4416 /* FeatureGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Services/FeatureGate.swift"; sourceTree = "<group>"; };
+		44D6762203E94E9FBA02B40A /* MediaPlayerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Services/MediaPlayerService.swift"; sourceTree = "<group>"; };
+		9D3EFCD916B64E59BE3EDE2D /* PurchaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Services/PurchaseManager.swift"; sourceTree = "<group>"; };
+		01FEB1E119A445D2864FE786 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Services/SessionStore.swift"; sourceTree = "<group>"; };
+		54063CA836FD4ADDAC04E016 /* URLRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Services/URLRouter.swift"; sourceTree = "<group>"; };
+		1E8E808AB66E4E649FE73EAB /* AutomotiveTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Theme/AutomotiveTheme.swift"; sourceTree = "<group>"; };
+		DC6F3A1A3E5A461BBD573E96 /* BrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Views/Browser/BrowserView.swift"; sourceTree = "<group>"; };
+		9DD26FC4EF0947C1949456B1 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Views/Home/HomeView.swift"; sourceTree = "<group>"; };
+		F2F8847B63834E5F9996F63B /* LegalViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Views/Legal/LegalViews.swift"; sourceTree = "<group>"; };
+		35E42FCA41A34E31A993E525 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Views/Onboarding/OnboardingView.swift"; sourceTree = "<group>"; };
+		D991F0AACB2E4D87BE48466C /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Views/Paywall/PaywallView.swift"; sourceTree = "<group>"; };
+		469CBAFFD057451DBECA376E /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Views/Player/PlayerView.swift"; sourceTree = "<group>"; };
+		97F17BC010854E4CB67116B4 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Views/RootView.swift"; sourceTree = "<group>"; };
+		E3685B48BEF64998BFAE2F03 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DriveBrowser/Views/Settings/SettingsView.swift"; sourceTree = "<group>"; };
+		4D6AF735B9594F70A44C3FA9 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = "DriveBrowser/Resources/ar.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		12D7D741B94349C0861E137F /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = "DriveBrowser/Resources/en.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		A7CB8B551CB048FEBC2E4F47 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = "DriveBrowser/Store/Products.storekit"; sourceTree = "<group>"; };
+		02283F61367B48F3959E1FC6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = DriveBrowser/Resources/Assets.xcassets; sourceTree = "<group>"; };
+		000DBB17246E496AAFC6ABD4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = DriveBrowser/Info.plist; sourceTree = "<group>"; };
+		E0E5D48DF05A45AAA7BC01F7 /* DriveBrowser.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DriveBrowser/DriveBrowser.entitlements; sourceTree = "<group>"; };
+		1C1FA385110E4382A4237278 /* Drive Browser.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Drive Browser.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A625EAED83C4139A515C697 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		8E2090D317664FB893C0B605 /* AVKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVKit.framework; path = System/Library/Frameworks/AVKit.framework; sourceTree = SDKROOT; };
+		E2C15804C9414C6DB80AE04C /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		4FDA84B35B58465D832BA8D3 /* CarPlay.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CarPlay.framework; path = System/Library/Frameworks/CarPlay.framework; sourceTree = SDKROOT; };
+		0BB227F932C04B04B8E44EB1 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		41F2F9EC2E5E4671A477840F /* MediaPlayer.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MediaPlayer.framework; path = System/Library/Frameworks/MediaPlayer.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4B83900094544E5A8A8F748E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5AB90795AD44AC3A7709D48 /* WebKit.framework in Frameworks */,
+				28E432916F764E8BA59D4110 /* AVKit.framework in Frameworks */,
+				13645090339842958086AC09 /* AVFoundation.framework in Frameworks */,
+				A2FE6E592440480D95C2CC79 /* CarPlay.framework in Frameworks */,
+				3802AB7E5BDC4D6E9B8BE019 /* StoreKit.framework in Frameworks */,
+				62BCFB0D38D54F71A68A3CD7 /* MediaPlayer.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A26E6080B8FD402881A3B659 = {
+			isa = PBXGroup;
+			children = (
+				BDC8D6077D074B94BC0C483A /* DriveBrowser */,
+				844C570AFF4C4A098C767534 /* Frameworks */,
+				E6374934893B4EB898829BEF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BDC8D6077D074B94BC0C483A /* DriveBrowser */ = {
+			isa = PBXGroup;
+			children = (
+				6448E6F9D65F4F33843A991E /* AppDelegate.swift */, 6359F15DB9EB404785D7F676 /* AppModel.swift */, C6AD0C149F2F4C2AAF411762 /* CarPlayBridge.swift */, B82905DA99E140F2817909A9 /* DriveBrowserApp.swift */, 032ED8DCE59D4862B096FF00 /* SceneDelegate.swift */, 071AB2875F24485BB77D964D /* CarPlaySceneDelegate.swift */, D3AC162F7BDC474DBABC6060 /* BrowserModels.swift */, 1FFC8942016E4E699B655658 /* DefaultShortcuts.swift */, 1039A3A27EED4D97ABC5126A /* BrowserController.swift */, F35761EDA01343808099E469 /* DRMCapability.swift */, E402E4DC3C95450885EE4416 /* FeatureGate.swift */, 44D6762203E94E9FBA02B40A /* MediaPlayerService.swift */, 9D3EFCD916B64E59BE3EDE2D /* PurchaseManager.swift */, 01FEB1E119A445D2864FE786 /* SessionStore.swift */, 54063CA836FD4ADDAC04E016 /* URLRouter.swift */, 1E8E808AB66E4E649FE73EAB /* AutomotiveTheme.swift */, DC6F3A1A3E5A461BBD573E96 /* BrowserView.swift */, 9DD26FC4EF0947C1949456B1 /* HomeView.swift */, F2F8847B63834E5F9996F63B /* LegalViews.swift */, 35E42FCA41A34E31A993E525 /* OnboardingView.swift */, D991F0AACB2E4D87BE48466C /* PaywallView.swift */, 469CBAFFD057451DBECA376E /* PlayerView.swift */, 97F17BC010854E4CB67116B4 /* RootView.swift */, E3685B48BEF64998BFAE2F03 /* SettingsView.swift */,
+				4D6AF735B9594F70A44C3FA9 /* Localizable.strings */, 12D7D741B94349C0861E137F /* Localizable.strings */, A7CB8B551CB048FEBC2E4F47 /* Products.storekit */,
+				02283F61367B48F3959E1FC6 /* Assets.xcassets */,
+				000DBB17246E496AAFC6ABD4 /* Info.plist */,
+				E0E5D48DF05A45AAA7BC01F7 /* DriveBrowser.entitlements */,
+			);
+			name = DriveBrowser;
+			sourceTree = "<group>";
+		};
+		844C570AFF4C4A098C767534 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4A625EAED83C4139A515C697 /* WebKit.framework */, 8E2090D317664FB893C0B605 /* AVKit.framework */, E2C15804C9414C6DB80AE04C /* AVFoundation.framework */, 4FDA84B35B58465D832BA8D3 /* CarPlay.framework */, 0BB227F932C04B04B8E44EB1 /* StoreKit.framework */, 41F2F9EC2E5E4671A477840F /* MediaPlayer.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E6374934893B4EB898829BEF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1C1FA385110E4382A4237278 /* Drive Browser.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		48733A84FB8548479D72815A /* DriveBrowser */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E568C97487AE485EB91D8B61 /* Build configuration list for PBXNativeTarget "DriveBrowser" */;
+			buildPhases = (
+				EA776A23771E4A6C91B1BBF5 /* Sources */,
+				4B83900094544E5A8A8F748E /* Frameworks */,
+				8EBAFEA7E0D644BD86275B6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DriveBrowser;
+			productName = DriveBrowser;
+			productReference = 1C1FA385110E4382A4237278 /* Drive Browser.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A49781EEEE2D4FC39EBF6DCF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 08AC123B79B6408EB441BA52 /* Build configuration list for PBXProject "DriveBrowser" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ar,
+				Base,
+			);
+			mainGroup = A26E6080B8FD402881A3B659;
+			productRefGroup = E6374934893B4EB898829BEF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				48733A84FB8548479D72815A /* DriveBrowser */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8EBAFEA7E0D644BD86275B6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C9206B668AD645E59CF6C595 /* Localizable.strings in Resources */,
+				9502A48322654934AD309D66 /* Localizable.strings in Resources */,
+				063960E6AAFC46FE9B75ECBC /* Products.storekit in Resources */,
+				F1683BFEB2F1459ABB16FCC8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EA776A23771E4A6C91B1BBF5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				50D27F5F91244496A4F6B419 /* AppDelegate.swift in Sources */,
+				FA3E60D4BAE243EC8C46CE8E /* AppModel.swift in Sources */,
+				279F106D98F74ABD8C096C8F /* CarPlayBridge.swift in Sources */,
+				B3AE9FE988FA42A784FA2175 /* DriveBrowserApp.swift in Sources */,
+				9A0EA28C67754640AC1E45A7 /* SceneDelegate.swift in Sources */,
+				7DEB836DF9DC41D9A6CD9E7A /* CarPlaySceneDelegate.swift in Sources */,
+				CB9123A6C9504E71B9DA53D2 /* BrowserModels.swift in Sources */,
+				B9C9C115A16545A6BD467654 /* DefaultShortcuts.swift in Sources */,
+				BC57EAC4543C4B9494647F87 /* BrowserController.swift in Sources */,
+				A7210698A5504441961369EE /* DRMCapability.swift in Sources */,
+				8267FAD5E16C4026A6FD7BA6 /* FeatureGate.swift in Sources */,
+				ADFFC44F13E74EC28D068E6F /* MediaPlayerService.swift in Sources */,
+				FD720F8928354468AF7B8006 /* PurchaseManager.swift in Sources */,
+				2423D46C47AF4513B29194B2 /* SessionStore.swift in Sources */,
+				1E0AB32E402F42CCA5A1EF4F /* URLRouter.swift in Sources */,
+				A5BE9258F672416097E78AC1 /* AutomotiveTheme.swift in Sources */,
+				37FF1B2C212C4D1EB01386C5 /* BrowserView.swift in Sources */,
+				7A3606A7F38547BEA7358A18 /* HomeView.swift in Sources */,
+				DFBA1D8B80674C7581BB5142 /* LegalViews.swift in Sources */,
+				64F2CFA528324605B2ACBE1C /* OnboardingView.swift in Sources */,
+				9D22D2179D564F779C9AF180 /* PaywallView.swift in Sources */,
+				A6DBF3BFF22F4CCE9F3E95D8 /* PlayerView.swift in Sources */,
+				292E6DA1610247E8A8F68BA2 /* RootView.swift in Sources */,
+				EC0AA86223C74C93AA7CB0EC /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		EF0CD4898A49468398B5F1B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_DYNAMIC_NO_PIC = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9999C914027142ED9166390A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		85611A01D3C34A0B8C3234D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = DriveBrowser/DriveBrowser.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DriveBrowser/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = net.vorqia.drivebrowser;
+				PRODUCT_NAME = "Drive Browser";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CB6F8161FB8348859D93F976 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = DriveBrowser/DriveBrowser.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DriveBrowser/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = net.vorqia.drivebrowser;
+				PRODUCT_NAME = "Drive Browser";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		08AC123B79B6408EB441BA52 /* Build configuration list for PBXProject "DriveBrowser" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EF0CD4898A49468398B5F1B4 /* Debug */,
+				9999C914027142ED9166390A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E568C97487AE485EB91D8B61 /* Build configuration list for PBXNativeTarget "DriveBrowser" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				85611A01D3C34A0B8C3234D6 /* Debug */,
+				CB6F8161FB8348859D93F976 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A49781EEEE2D4FC39EBF6DCF /* Project object */;
+}
