@@ -20,7 +20,7 @@
           "locale" : "ar"
         }
       ],
-      "productID" : "net.vorqia.drivebrowser.pro.lifetime",
+      "productID" : "drivebrowser.vorqia.net.pro.lifetime",
       "referenceName" : "Lifetime Pro",
       "type" : "NonConsumable"
     }
@@ -63,7 +63,7 @@
               "locale" : "ar"
             }
           ],
-          "productID" : "net.vorqia.drivebrowser.pro.monthly",
+          "productID" : "drivebrowser.vorqia.net.pro.monthly",
           "recurringSubscriptionPeriod" : "P1M",
           "referenceName" : "Monthly",
           "subscriptionGroupID" : "DBSUBGROUP01",
@@ -96,7 +96,7 @@
               "locale" : "ar"
             }
           ],
-          "productID" : "net.vorqia.drivebrowser.pro.yearly",
+          "productID" : "drivebrowser.vorqia.net.pro.yearly",
           "recurringSubscriptionPeriod" : "P1Y",
           "referenceName" : "Yearly",
           "subscriptionGroupID" : "DBSUBGROUP01",

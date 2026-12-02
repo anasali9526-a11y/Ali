@@ -3,9 +3,9 @@ import StoreKit
 import Combine
 
 enum DriveProductID {
-    static let monthly = "net.vorqia.drivebrowser.pro.monthly"
-    static let yearly = "net.vorqia.drivebrowser.pro.yearly"
-    static let lifetime = "net.vorqia.drivebrowser.pro.lifetime"
+    static let monthly = "drivebrowser.vorqia.net.pro.monthly"
+    static let yearly = "drivebrowser.vorqia.net.pro.yearly"
+    static let lifetime = "drivebrowser.vorqia.net.pro.lifetime"
     static let all: Set<String> = [monthly, yearly, lifetime]
 }
 

@@ -282,7 +282,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0.0;
-				PRODUCT_BUNDLE_IDENTIFIER = net.vorqia.drivebrowser;
+				PRODUCT_BUNDLE_IDENTIFIER = drivebrowser.vorqia.net;
 				PRODUCT_NAME = "Drive Browser";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
@@ -309,7 +309,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0.0;
-				PRODUCT_BUNDLE_IDENTIFIER = net.vorqia.drivebrowser;
+				PRODUCT_BUNDLE_IDENTIFIER = drivebrowser.vorqia.net;
 				PRODUCT_NAME = "Drive Browser";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;

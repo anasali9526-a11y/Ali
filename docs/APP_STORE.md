@@ -18,7 +18,7 @@ No tracking SDKs are bundled in this source.
 ## Capabilities to enable in Developer Portal
 1. Associated App ID capabilities: CarPlay Audio (Video later).
 2. In-App Purchase.
-3. App Groups: `group.net.vorqia.drivebrowser` (optional shared container).
+3. App Groups: `group.drivebrowser.vorqia.net` (optional shared container).
 
 ## Products in App Store Connect
 Create the three product IDs matching `Products.storekit`.

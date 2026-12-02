@@ -25,7 +25,7 @@ targets:
       - path: DriveBrowser/Store/Products.storekit
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: net.vorqia.drivebrowser
+        PRODUCT_BUNDLE_IDENTIFIER: drivebrowser.vorqia.net
         INFOPLIST_FILE: DriveBrowser/Info.plist
         CODE_SIGN_ENTITLEMENTS: DriveBrowser/DriveBrowser.entitlements
         PRODUCT_NAME: Drive Browser

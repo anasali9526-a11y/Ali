@@ -7,7 +7,7 @@
 
 ## فتح المشروع
 - `DriveBrowser.xcodeproj`
-- Bundle ID: `net.vorqia.drivebrowser`
+- Bundle ID: `drivebrowser.vorqia.net`
 - iOS 17+
 - Scheme: `DriveBrowser` (مع `Products.storekit`)
 

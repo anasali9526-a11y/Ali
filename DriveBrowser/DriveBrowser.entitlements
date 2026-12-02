@@ -2,14 +2,7 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<!-- Request from Apple Developer portal before App Store / device CarPlay testing -->
-	<key>com.apple.developer.carplay-audio</key>
+	<key>get-task-allow</key>
 	<true/>
-	<!-- Parked / passenger video requires separate Apple approval; keep disabled until granted -->
-	<!-- <key>com.apple.developer.carplay-video</key><true/> -->
-	<key>com.apple.security.application-groups</key>
-	<array>
-		<string>group.net.vorqia.drivebrowser</string>
-	</array>
 </dict>
 </plist>
